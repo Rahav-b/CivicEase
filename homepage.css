@@ -1,0 +1,627 @@
+
+/* ==================================================
+   CIVICEASE - HOMEPAGE CSS
+   Theme: Purple, Pink and Blue Gradient
+   ================================================== */
+
+
+/* 1. GENERAL STYLING */
+
+/* Applies common styling to all HTML elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Enables smooth scrolling when navigation links are clicked */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Styles the entire webpage */
+body {
+    min-height: 100vh;
+    color: #24105b;
+
+    /* Creates a gradient background using multiple colours */
+    background: linear-gradient(
+        120deg,
+        #d9bdff 0%,
+        #e8cafa 30%,
+        #f4dafa 55%,
+        #e4d9ff 78%,
+        #cbdcff 100%
+    );
+
+    /* Keeps the background fixed while scrolling */
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+
+/* 2. HEADER SECTION */
+
+/* Aligns the website heading and subtitle to the centre */
+header {
+    text-align: center;
+    padding: 28px 15px 23px;
+    background: transparent;
+}
+
+/* Styles the main CivicEase heading */
+header h1 {
+    display: inline-block;
+    font-size: 62px;
+    font-weight: 800;
+    letter-spacing: -2px;
+
+    /* Applies a gradient colour to the heading text */
+    background: linear-gradient(
+        90deg,
+        #26105e,
+        #6530c9,
+        #a12a9e
+    );
+
+    /* Makes the gradient visible inside the text */
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Adds a government building emoji before the heading */
+header h1::before {
+    content: "🏛️";
+    color:initial;
+    display: inline-block;
+    font-size: 42px;
+    margin-right: 17px;
+    vertical-align: 8px;
+    background: linear-gradient(135deg, #8539d0, #c348bb);
+    padding: 8px 13px;
+    border-radius: 18px;
+}
+
+/* Styles the subtitle below the website name */
+header p {
+    color: #32145e;
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 3px;
+    letter-spacing: 0.3px;
+}
+
+/* Adds decorative lines on both sides of the subtitle */
+header p::before,
+header p::after {
+    content: "";
+    display: inline-block;
+    width: 50px;
+    height: 2px;
+    background: #8d48bd;
+    vertical-align: middle;
+    margin: 0 14px;
+}
+
+
+/* 3. NAVIGATION BAR */
+
+/* Creates the navigation bar containing Home, Services, About and Contact */
+nav {
+    width: 67%;
+    margin: 0 auto;
+
+    /* Gives the navigation bar a gradient background */
+    background: linear-gradient(
+        110deg,
+        #56318e,
+        #67459b,
+        #593486
+    );
+
+    padding: 10px 15px;
+    border-radius: 22px;
+
+    /* Arranges navigation links in a horizontal row */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    /* Adds a shadow below the navigation bar */
+    box-shadow: 0 6px 18px rgba(61, 28, 104, 0.17);
+}
+
+/* Styles individual navigation links */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 650;
+    padding: 10px 26px;
+    border-radius: 30px;
+
+    /* Makes hover animations smooth */
+    transition: all 0.3s ease;
+}
+
+/* Adds an icon before the Home link */
+nav a:nth-child(1)::before {
+    content: "⌂  ";
+}
+
+/* Adds an icon before the Services link */
+nav a:nth-child(2)::before {
+    content: "▦  ";
+}
+
+/* Adds an icon before the About link */
+nav a:nth-child(3)::before {
+    content: "ⓘ  ";
+}
+
+/* Adds an icon before the Contact link */
+nav a:nth-child(4)::before {
+    content: "✉  ";
+}
+
+/* Highlights the Home link and changes link appearance on hover */
+nav a:first-child,
+nav a:hover {
+    background: linear-gradient(100deg, #e65fc4, #a64ce1);
+    color: white;
+    transform: translateY(-2px);
+}
+
+
+/* 4. INTRODUCTION SECTION */
+
+/* Aligns the welcome heading and description to the centre */
+.intro {
+    text-align: center;
+    padding: 22px 20px 35px;
+    background: transparent;
+}
+
+/* Styles the Welcome to CivicEase heading */
+.intro h2 {
+    font-size: 52px;
+    font-weight: 800;
+    color: #28105e;
+    margin-bottom: 10px;
+    letter-spacing: -1px;
+}
+
+/* Gives the CivicEase text a gradient colour */
+.intro h2 span {
+    background: linear-gradient(90deg, #7132d0, #ba38ad);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Styles the introduction paragraph */
+.intro p {
+    font-size: 20px;
+    color: #493071;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+
+/* 5. SERVICE GRID */
+
+/* Arranges all 13 government service cards in a grid */
+.grid {
+    position: relative;
+    display: grid;
+
+    /* Displays four service cards in each row */
+    grid-template-columns: repeat(4, 1fr);
+
+    /* Adds space between the service cards */
+    gap: 20px;
+
+    max-width: 1400px;
+    margin: 40px auto;
+    padding: 20px;
+    background: transparent;
+
+    /* Prevents decorative elements from overflowing */
+    overflow: hidden;
+}
+
+/* Adds decorative curved lines behind the service cards */
+.grid::before,
+.grid::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50%;
+    width: 125%;
+    height: 180px;
+    left: -12%;
+}
+
+/* Positions and rotates the first decorative curve */
+.grid::before {
+    bottom: -120px;
+    transform: rotate(-5deg);
+}
+
+/* Positions and rotates the second decorative curve */
+.grid::after {
+    bottom: -145px;
+    transform: rotate(4deg);
+}
+
+
+/* 6. SERVICE CARDS */
+
+/* Styles each individual government service card */
+.card {
+    position: relative;
+    width: 100%;
+
+    /* Sets the minimum height of each card */
+    min-height: 250px;
+
+    padding: 25px 20px;
+    margin: 0;
+    box-sizing: border-box;
+
+    /* Arranges the icon, title and description vertically */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    text-align: center;
+
+    /* Removes the default underline from clickable links */
+    text-decoration: none;
+
+    color: inherit;
+    cursor: pointer;
+
+    /* Gives the cards a transparent glass-like appearance */
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-radius: 20px;
+
+    /* Adds a soft shadow around each card */
+    box-shadow: 0 5px 14px rgba(77, 41, 121, 0.08);
+
+    /* Creates a smooth hover animation */
+    transition: all 0.35s ease;
+}
+
+/* Styles the service name inside each card */
+.card h2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    /* Adds space between the icon and service name */
+    gap: 15px;
+
+    width: 100%;
+    font-size: 20px;
+    font-weight: 700;
+    color: #25105f;
+    text-align: center;
+}
+
+/* Styles the one-line service information */
+.card p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-top: 12px;
+    color: #555;
+}
+
+
+/* 7. SERVICE ICONS */
+
+.service-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 85px;
+    height: 85px;
+    margin: 0;
+
+    border-radius: 22px;
+
+    background: linear-gradient(135deg, #f0d8ff, #e8dfff);
+
+    font-size: 45px;
+    border: 1px solid #dfc4fa;
+}
+
+
+/* 8. CARD HOVER EFFECT */
+
+/* Changes the appearance when the mouse moves over a card */
+.card:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.9);
+    border-color: #c78bea;
+    box-shadow: 0 12px 25px rgba(100, 45, 150, 0.16);
+}
+
+
+/* 9. FOOTER */
+
+/* Styles the bottom section of the webpage */
+footer {
+    background: linear-gradient(110deg, #47216d, #54227d, #722c91);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+/* Styles the first footer paragraph */
+footer p:first-child {
+    font-size: 19px;
+    font-weight: 500;
+}
+
+/* Styles the last footer paragraph */
+footer p:last-child {
+    font-size: 14px;
+    color: #ead9ff;
+}
+
+
+/* 10. TABLET RESPONSIVENESS */
+
+/* Applies these styles when screen width is 900px or smaller */
+@media (max-width: 900px) {
+
+    /* Reduces the website heading size */
+    header h1 {
+        font-size: 45px;
+    }
+
+    /* Reduces the introduction heading size */
+    .intro h2 {
+        font-size: 38px;
+    }
+
+    /* Increases navigation bar width */
+    nav {
+        width: 90%;
+    }
+
+    nav a {
+        padding: 10px 14px;
+        font-size: 16px;
+    }
+
+    /* Displays two service cards in each row */
+    .grid {
+        padding: 25px 5%;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card h2 {
+        font-size: 17px;
+    }
+
+    .service-icon {
+    width: 55px;
+    height: 52px;
+    font-size: 27px;
+}
+}
+
+
+/* 11. MOBILE RESPONSIVENESS */
+
+/* Applies these styles when screen width is 600px or smaller */
+@media (max-width: 600px) {
+
+    /* Reduces the main heading size */
+    header h1 {
+        font-size: 35px;
+    }
+
+    header h1::before {
+        font-size: 25px;
+        margin-right: 8px;
+    }
+
+    header p {
+        font-size: 13px;
+    }
+
+    /* Reduces decorative lines beside the subtitle */
+    header p::before,
+    header p::after {
+        width: 15px;
+        margin: 0 5px;
+    }
+
+    /* Makes navigation links wrap onto multiple lines */
+    nav {
+        width: 95%;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+
+    /* Adjusts introduction spacing for mobile */
+    .intro {
+        padding: 40px 15px;
+    }
+
+    .intro h2 {
+        font-size: 29px;
+    }
+
+    .intro p {
+        font-size: 15px;
+    }
+
+    /* Displays only one service card in each row */
+    .grid {
+        grid-template-columns: 1fr;
+        padding: 25px 6%;
+        gap: 15px;
+    }
+
+    /* Adjusts card size for mobile screens */
+    .card {
+        min-height: 230px;
+        padding: 20px 15px;
+    }
+
+    .card h2 {
+        font-size: 19px;
+    }
+
+    /* Adjusts service icon dimensions */
+    .service-icon {
+    width: 60px;
+    height: 52px;
+    font-size: 30px;
+}
+
+    footer p:first-child {
+        font-size: 16px;
+    }
+}
+/* 12. SEARCH FUNCTIONALITY */
+
+.search-container {
+    width: 90%;
+    max-width: 550px;
+    margin: 10px auto 25px;
+    text-align: center;
+}
+
+#serviceSearch {
+    width: 100%;
+    padding: 15px 22px;
+    font-size: 16px;
+    color: #32145e;
+    background: rgba(255, 255, 255, 0.8);
+
+    border: 2px solid #a855c9;
+    border-radius: 30px;
+
+    outline: none;
+    box-shadow: 0 5px 15px rgba(77, 41, 121, 0.10);
+
+    transition: all 0.3s ease;
+}
+
+#serviceSearch:focus {
+    border-color: #e65fc4;
+    box-shadow: 0 5px 18px rgba(166, 76, 225, 0.25);
+}
+
+#serviceSearch::placeholder {
+    color: #80669d;
+}
+
+/* NO RESULTS MESSAGE */
+
+.no-results {
+    text-align: center;
+    color: #8b267e;
+    font-size: 17px;
+    font-weight: 600;
+    margin: 20px auto;
+}
+
+/* HIDE NON-MATCHING CARDS */
+
+.card.is-hidden {
+    display: none;
+}
+
+/* MOBILE SEARCH */
+
+@media (max-width: 600px) {
+    .search-container {
+        width: 88%;
+    }
+
+    #serviceSearch {
+        font-size: 14px;
+        padding: 13px 17px;
+    }
+}
+/* ABOUT SECTION */
+
+.about-section {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 45px 35px;
+
+    background: rgba(255, 255, 255, 0.65);
+
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-radius: 25px;
+
+    box-shadow: 0 8px 22px rgba(77, 41, 121, 0.10);
+
+    text-align: center;
+}
+
+.about-section h2 {
+    font-size: 36px;
+    color: #28105e;
+    margin-bottom: 25px;
+}
+
+.about-section h2 span {
+    background: linear-gradient(90deg, #7132d0, #ba38ad);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.about-section p {
+    font-size: 17px;
+    color: #493071;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-section .about-note {
+    margin-top: 25px;
+    padding: 15px;
+    background: rgba(230, 200, 250, 0.5);
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .about-section {
+        width: 90%;
+        padding: 30px 20px;
+    }
+
+    .about-section h2 {
+        font-size: 27px;
+    }
+
+    .about-section p {
+        font-size: 15px;
+    }
+}
